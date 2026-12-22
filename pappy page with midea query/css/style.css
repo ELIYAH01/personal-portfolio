@@ -1,0 +1,60 @@
+* {
+  padding: 0;
+  margin: 0%;
+}
+
+.header-footer {
+  background-color: #195774;
+  text-align: center;
+  color: white;
+  padding: 20px 0;
+}
+
+img {
+  width: 100%;
+}
+
+.banner-image {
+  margin-bottom: 63px;
+}
+
+.puppies div p {
+  display: none;
+}
+
+.puppies {
+  width: 500px;
+  margin: 0 auto;
+}
+
+.puppies div {
+  margin: 45px 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+footer h2 {
+  padding: 50px 0;
+}
+
+/* the first mefia query */
+@media (min-width: 1000px) {
+  .puppies {
+    display: flex;
+    justify-content: space-between;
+    width: 960px;
+  }
+  .puppies div p {
+    display: block;
+    background-color: #ee4d65;
+    width: 175px;
+    height: 179px;
+  }
+  .text {
+    font-size: 50px;
+    padding: 67px;
+    text-align: center;
+  }
+}

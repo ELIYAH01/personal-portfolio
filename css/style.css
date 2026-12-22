@@ -1,0 +1,111 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+.bg-img {
+  background-image: url("../images/pictures/back1.jpg");
+}
+
+.ptext-color {
+  color: pink !important;
+}
+
+.t-color {
+  background-color: chocolate;
+}
+
+:root {
+  --brand: #0d6efd; /* primary */
+  --muted: #6c757d;
+  --glass: rgba(255, 255, 255, 0.06);
+}
+
+/* Page base */
+html,
+body {
+  height: 100%;
+}
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  color: #212529;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Navbar */
+.navbar-brand strong {
+  letter-spacing: 0.6px;
+}
+.navbar .nav-link {
+  color: var(--muted);
+}
+
+/* Hero */
+.hero {
+  padding: 6rem 0 4rem;
+}
+.hero .lead {
+  font-size: 1.125rem;
+}
+
+.project-img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Skills */
+.skill-name {
+  font-weight: 600;
+}
+
+/* Contact */
+.contact-card {
+  backdrop-filter: blur(6px);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0.65)
+  );
+  border-radius: 12px;
+  padding: 1.2rem;
+}
+
+/* Footer */
+footer {
+  padding: 2.25rem 0;
+}
+
+/* Responsive fine-tunes */
+@media (max-width: 767.98px) {
+  .hero {
+    padding: 3.5rem 0;
+  }
+  .project-img {
+    height: 160px;
+  }
+}
+
+.copyright {
+  background-color: black !important;
+  color: pink;
+}
+
+.pro-bg {
+  background-color: chocolate;
+}
+
+div ul li a:hover,
+div ul li a.active {
+  color: brown !important;
+}
+
+#contact {
+  background-color: white;
+}
